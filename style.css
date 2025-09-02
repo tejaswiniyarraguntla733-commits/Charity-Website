@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Poppins","sans-serif";
+}
+header{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../AIT/Img/charitybg.jpg);
+    background-position: bottom center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+nav{
+    display: flex;
+    padding: 2px 5px;
+}
+nav img{
+    cursor: pointer;
+    width:150px;
+    height:100px;
+}
+nav ul{
+    text-align: right;
+    flex: 1;
+}
+nav ul li{
+    display: inline-block;
+    padding:15px;
+}
+nav ul li a{
+    color: white;
+    font-size: 16px;
+}
+nav ul li a:hover{
+    color: #ff7657;
+}
+nav ul li a::after{
+    content: "";
+    width:0;
+    height:2px;
+    background-color: #ff7657;
+    transition: .5s;
+    display: block;
+}
+nav ul li a:hover::after{
+    width: 100px;
+}
+button{
+    padding: 5px 40px;
+    color: white;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    background: linear-gradient(110deg, #ff7657 40%, #833556 60%);
+}
+.head{
+    margin: 5px;
+    color: whitesmoke;
+    text-align: center;
+}
+.head h2{
+    font-size: 22px;
+    line-height: 26px;
+    padding-bottom: 30px;
+    padding-top: 5%;
+    padding-right: 40px;
+}
+.head h1{
+    font-size: 70px;
+    font-size: bolder;
+    line-height: 1em;
+    padding-bottom: 5%;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 140vh;
+    padding:10% 7%;
+    background-color: #833556;
+}
+.about-left-side{
+    padding-top: 10%;
+    color:white;
+}
+.about-left-side h1{
+    color:white;
+    font-size: 50px;
+    padding-bottom: 22px;
+    font-weight: bolder;
+}
+.about-left-side h3{
+    color: white;
+    font-size:18px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+.about-left-side p{
+    color: white;
+    font-size: 16px;
+    padding-right: 35px;
+    line-height: 24px;
+    padding-top: 7%;
+    padding-bottom: 8%;
+}
+.about-right-side img{
+    width: 770px;
+    height: 776px;
+}
+.what{
+    width: 100%;
+    height:280vh;
+    background-color: white;
+    padding-top: 10%;
+    padding-left: 10%;
+}
+.what h1{
+    font-size: 80px;
+    font-weight: bolder;
+}
+hr{
+    margin:2% 2%;
+    background: linear-gradient(110deg, #ff7657 40%, #833556 60%);
+    padding: 10px 0;
+
+}
+.what p{
+    padding-top: 30px;
+    padding-right: 40px;
+    padding-bottom: 40px;
+    font-size: 20px;
+    font-weight: bolder;
+    line-height: 1.5;
+
+}
+.what p span{
+    font-size: 30px;
+    color: #833556;
+}
+.what p, .what button{
+    margin-left:55%;
+}
+.cards{
+    margin-top: 10%;
+    margin-right: 10%;
+    display: flex;
+    width:70px;
+    display: inline;
+    flex-direction: column;
+}
+.box{
+    padding:60px 50px;
+    background-color: #833556;
+    color:white;
+}
+.box h2{
+    font-size: 30px;
+    padding-bottom: 30px;
+}
+.box h5{
+    font-size: 16px;
+    padding-bottom: 40px;
+    font-weight: bolder;
+}
+.box1{
+    background-color: #833556;
+}
+.box2{
+    background-color: #833556;
+}
+.box3{
+    background-color: #833556;
+}
+.box4{
+    background-color: #833556;
+}
+.images img{
+    margin-top: 15%;
+    align-items:center ;
+}
+
+.action{
+    background-color: #833556;
+    padding-top: 10%;
+    margin-top: 10%;
+    color: white;
+    text-align: end;
+    height: 80vh;
+    
+}
+.action h3{
+    font-size: 35px;
+    font-weight: bolder;
+    padding-bottom: 20px;
+}
+.action h1{
+    font-size: 25px;
+    padding-bottom: 40px;
+}
+.contact{
+    background-color: black;
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    padding: 10% 10%;
+}
+
+.contact-left-side h2, 
+.contact-right-side h3{
+    font-size: 30px;
+    padding-bottom: 40px;
+    letter-spacing: 2px;
+}
+input{
+    padding:20px 40px;
+    font-size: 15px;
+    width:150%;
+    margin-top: 5%;
+}
+.contact-left-side h1{
+    padding-top: 40px;
+    font-size: 30px;
+}
+.contact-left-side p{
+    padding-top: 90px;
+}
+.contact-left-side p span{
+    color: #833556;
+    cursor: pointer;
+}
+.contact-right-side h4{
+    font-size: 16px;
+    font-weight: bolder;
+    padding-bottom: 20px;
+}
+
+.icons{
+    padding-top: 50px;
+}
+.icons i{
+    border-radius: 80px;
+    border:2px solid #833556;
+    font-size: 2p5x;
+    padding: 15px;
+    margin-right: 20px;
+    cursor: pointer;
+    transition: .4s;
+}
+.icons i:hover{
+    background-color: #833556;
+}
